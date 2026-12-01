@@ -1,7 +1,6 @@
 茅台资源站采集接口,https://caiji.maotaizy.cc/api.php/provide/vod/at/xml/
 如意资源网采集接口,https://cj.rycjapi.com/api.php/provide/vod/at/xml/
 星夜资源站采集接口,https://xyezy.com/api.php/provide/vod/at/xml/
-看看资源采集接口,https://f-1.cc/api.php/provide/vod/at/xml/
 新芒果资源站采集接口,https://caiji.mgzyapi.com/api.php/provide/vod/at/xml/
 影剧资源网采集接口,https://caiji.maotaizy.cc/api.php/provide/vod/at/xml/
 黑料资源网采集接口大全,https://www.heiliaozyapi.com/api.php/provide/vod/at/xml/

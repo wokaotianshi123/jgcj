@@ -13,10 +13,6 @@
       "name": "星夜资源站采集接口",
       "api": "https://xyezy.com/api.php/provide/vod"
     },
-    "293c": {
-      "name": "看看资源采集接口",
-      "api": "https://f-1.cc/api.php/provide/vod"
-    },
     "be30": {
       "name": "新芒果资源站采集接口",
       "api": "https://caiji.mgzyapi.com/api.php/provide/vod"
@@ -145,17 +141,21 @@
       "name": "极品资源网采集接口",
       "api": "https://jipinzyapi.com/api.php/provide/vod"
     },
+    "5384": {
+      "name": "巨量资源",
+      "api": "https://api.juliang.live/api/provide/vod"
+    },
     "6fbb": {
       "name": "吉吉资源",
       "api": "http://caiji.jjzyapi.com/api.php/provide/vod"
     },
+    "c0e9": {
+      "name": "母鸡资源",
+      "api": "https://mujiziyuan00.com/api.php/provide/vod"
+    },
     "20c5": {
       "name": "樱花资源",
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod"
-    },
-    "5384": {
-      "name": "巨量资源",
-      "api": "https://api.juliang.live/api/provide/vod"
     },
     "2a35": {
       "name": "厂长资源",
@@ -173,13 +173,9 @@
       "name": "猫眼资源",
       "api": "https://api.maoyanapi.top/api.php/provide/vod"
     },
-    "54d2": {
-      "name": "索尼资源",
-      "api": "https://suoniapi.com/api.php/provide/vod"
-    },
-    "c0e9": {
-      "name": "母鸡资源",
-      "api": "https://mujiziyuan00.com/api.php/provide/vod"
+    "1dfc": {
+      "name": "快车资源",
+      "api": "https://caiji.kuaichezy.org/api.php/provide/vod"
     },
     "3e78": {
       "name": "新浪资源",
@@ -197,13 +193,13 @@
       "name": "精品98",
       "api": "https://jp98.vip/api.php/provide/vod"
     },
-    "3710": {
-      "name": "免费资源站",
-      "api": "https://yuanlib.com/api.php/provide/vod"
-    },
     "f84f": {
       "name": "嘿嘿资源",
       "api": "https://api.heiapi.cc/api.php/provide/vod"
+    },
+    "3710": {
+      "name": "免费资源站",
+      "api": "https://yuanlib.com/api.php/provide/vod"
     },
     "e946": {
       "name": "火速资源",
@@ -217,57 +213,57 @@
       "name": "黑料资源",
       "api": "https://heiliaozyapi.com/api.php/provide/vod"
     },
-    "96ed": {
-      "name": "黄色仓库",
-      "api": "https://hsckzy888.com/api.php/provide/vod"
-    },
-    "1dfc": {
-      "name": "快车资源",
-      "api": "https://caiji.kuaichezy.org/api.php/provide/vod"
-    },
     "7873": {
       "name": "小鸡资源",
       "api": "https://api.xjzyapi.com/api/provide/vod"
     },
-    "2a98": {
-      "name": "CK伦理资源",
-      "api": "https://ckzy.me/api.php/provide/vod"
+    "96ed": {
+      "name": "黄色仓库",
+      "api": "https://hsckzy888.com/api.php/provide/vod"
     },
     "aa25": {
       "name": "桃花资源",
       "api": "https://thzy1.me/api.php/provide/vod"
     },
-    "fd1e": {
-      "name": "大奶子资源",
-      "api": "https://apidanaizi.com/api.php/provide/vod"
+    "2a98": {
+      "name": "CK伦理资源",
+      "api": "https://ckzy.me/api.php/provide/vod"
     },
     "138a": {
       "name": "杏吧资源",
       "api": "https://xingba111.com/api.php/provide/vod"
     },
+    "fd1e": {
+      "name": "大奶子资源",
+      "api": "https://apidanaizi.com/api.php/provide/vod"
+    },
     "afa7": {
       "name": "奥斯卡资源",
       "api": "https://aosikazy1.com/api.php/provide/vod"
-    },
-    "1a8e": {
-      "name": "jkun资源",
-      "api": "https://jkunzyapi.com/api.php/provide/vod"
     },
     "6403": {
       "name": "搜av资源",
       "api": "https://api.souavzyw.net/api.php/provide/vod"
     },
+    "1a8e": {
+      "name": "jkun资源",
+      "api": "https://jkunzyapi.com/api.php/provide/vod"
+    },
     "423c": {
       "name": "豆豆资源",
       "api": "https://api.douapi.cc/api.php/provide/vod"
     },
-    "0b5c": {
-      "name": "乐播资源",
-      "api": "https://lbapi9.com/api.php/provide/vod"
+    "54d2": {
+      "name": "索尼资源",
+      "api": "https://suoniapi.com/api.php/provide/vod"
     },
     "0070": {
       "name": "老色P资源",
       "api": "https://apilsbzy1.com/api.php/provide/vod"
+    },
+    "0b5c": {
+      "name": "乐播资源",
+      "api": "https://lbapi9.com/api.php/provide/vod"
     },
     "785a": {
       "name": "番号资源",

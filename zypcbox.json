@@ -43,20 +43,6 @@
       "download": ""
     },
     {
-      "key": "看看资源采集接口",
-      "name": "看看资源采集接口",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://f-1.cc/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "4",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
       "key": "新芒果资源站采集接口",
       "name": "新芒果资源站采集接口",
       "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.mgzyapi.com/api.php/provide/vod/at/xml",
@@ -65,7 +51,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "5",
+      "id": "4",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -79,7 +65,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "6",
+      "id": "5",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -93,7 +79,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "7",
+      "id": "6",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -107,7 +93,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "8",
+      "id": "7",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -121,7 +107,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "9",
+      "id": "8",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -135,7 +121,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "10",
+      "id": "9",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -149,7 +135,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "11",
+      "id": "10",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -163,7 +149,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "12",
+      "id": "11",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -177,7 +163,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "13",
+      "id": "12",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -191,7 +177,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "14",
+      "id": "13",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -205,7 +191,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "15",
+      "id": "14",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -219,7 +205,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "16",
+      "id": "15",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -233,7 +219,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "17",
+      "id": "16",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -247,7 +233,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "18",
+      "id": "17",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -261,7 +247,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "19",
+      "id": "18",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -275,7 +261,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "20",
+      "id": "19",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -289,7 +275,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "21",
+      "id": "20",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -303,7 +289,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "22",
+      "id": "21",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -317,7 +303,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "23",
+      "id": "22",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -331,7 +317,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "24",
+      "id": "23",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -345,7 +331,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "25",
+      "id": "24",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -359,7 +345,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "26",
+      "id": "25",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -373,7 +359,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "27",
+      "id": "26",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -387,7 +373,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "28",
+      "id": "27",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -401,7 +387,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "29",
+      "id": "28",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -415,7 +401,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "30",
+      "id": "29",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -429,7 +415,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "31",
+      "id": "30",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -443,7 +429,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "32",
+      "id": "31",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -457,7 +443,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "33",
+      "id": "32",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -471,7 +457,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "34",
+      "id": "33",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -485,7 +471,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "35",
+      "id": "34",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -494,6 +480,20 @@
       "key": "极品资源网采集接口",
       "name": "极品资源网采集接口",
       "api": "https://cfkua.wokaotianshi.eu.org/https://jipinzyapi.com/api.php/provide/vod/at/xml",
+      "playUrl": "",
+      "search": 1,
+      "group": "切片",
+      "status": true,
+      "type": 0,
+      "id": "35",
+      "isActive": true,
+      "resource": "",
+      "download": ""
+    },
+    {
+      "key": "巨量资源",
+      "name": "巨量资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://api.juliang.live/api/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -519,9 +519,9 @@
       "download": ""
     },
     {
-      "key": "樱花资源",
-      "name": "樱花资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://m3u8.apiyhzy.com/api.php/provide/vod/at/xml",
+      "key": "母鸡资源",
+      "name": "母鸡资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://mujiziyuan00.com/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -533,9 +533,9 @@
       "download": ""
     },
     {
-      "key": "巨量资源",
-      "name": "巨量资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://api.juliang.live/api/provide/vod/at/xml",
+      "key": "樱花资源",
+      "name": "樱花资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://m3u8.apiyhzy.com/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -603,29 +603,15 @@
       "download": ""
     },
     {
-      "key": "索尼资源",
-      "name": "索尼资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://suoniapi.com/api.php/provide/vod/at/xml",
+      "key": "快车资源",
+      "name": "快车资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.kuaichezy.org/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
       "status": true,
       "type": 0,
       "id": "44",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
-      "key": "母鸡资源",
-      "name": "母鸡资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://mujiziyuan00.com/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "45",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -639,7 +625,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "46",
+      "id": "45",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -653,7 +639,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "47",
+      "id": "46",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -667,7 +653,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "48",
+      "id": "47",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -676,6 +662,20 @@
       "key": "精品98",
       "name": "精品98",
       "api": "https://cfkua.wokaotianshi.eu.org/https://jp98.vip/api.php/provide/vod/at/xml",
+      "playUrl": "",
+      "search": 1,
+      "group": "切片",
+      "status": true,
+      "type": 0,
+      "id": "48",
+      "isActive": true,
+      "resource": "",
+      "download": ""
+    },
+    {
+      "key": "嘿嘿资源",
+      "name": "嘿嘿资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://api.heiapi.cc/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -701,20 +701,6 @@
       "download": ""
     },
     {
-      "key": "嘿嘿资源",
-      "name": "嘿嘿资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://api.heiapi.cc/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "51",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
       "key": "火速资源",
       "name": "火速资源",
       "api": "https://cfkua.wokaotianshi.eu.org/https://api.huosuapi.cc/api.php/provide/vod/at/xml",
@@ -723,7 +709,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "52",
+      "id": "51",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -737,7 +723,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "53",
+      "id": "52",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -746,6 +732,20 @@
       "key": "黑料资源",
       "name": "黑料资源",
       "api": "https://cfkua.wokaotianshi.eu.org/https://heiliaozyapi.com/api.php/provide/vod/at/xml",
+      "playUrl": "",
+      "search": 1,
+      "group": "切片",
+      "status": true,
+      "type": 0,
+      "id": "53",
+      "isActive": true,
+      "resource": "",
+      "download": ""
+    },
+    {
+      "key": "小鸡资源",
+      "name": "小鸡资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://api.xjzyapi.com/api/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -771,29 +771,15 @@
       "download": ""
     },
     {
-      "key": "快车资源",
-      "name": "快车资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.kuaichezy.org/api.php/provide/vod/at/xml",
+      "key": "桃花资源",
+      "name": "桃花资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://thzy1.me/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
       "status": true,
       "type": 0,
       "id": "56",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
-      "key": "小鸡资源",
-      "name": "小鸡资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://api.xjzyapi.com/api/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "57",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -807,35 +793,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "58",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
-      "key": "桃花资源",
-      "name": "桃花资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://thzy1.me/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "59",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
-      "key": "大奶子资源",
-      "name": "大奶子资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://apidanaizi.com/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "60",
+      "id": "57",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -849,7 +807,21 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "61",
+      "id": "58",
+      "isActive": true,
+      "resource": "",
+      "download": ""
+    },
+    {
+      "key": "大奶子资源",
+      "name": "大奶子资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://apidanaizi.com/api.php/provide/vod/at/xml",
+      "playUrl": "",
+      "search": 1,
+      "group": "切片",
+      "status": true,
+      "type": 0,
+      "id": "59",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -863,21 +835,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "62",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
-      "key": "jkun资源",
-      "name": "jkun资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://jkunzyapi.com/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "63",
+      "id": "60",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -891,7 +849,21 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "64",
+      "id": "61",
+      "isActive": true,
+      "resource": "",
+      "download": ""
+    },
+    {
+      "key": "jkun资源",
+      "name": "jkun资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://jkunzyapi.com/api.php/provide/vod/at/xml",
+      "playUrl": "",
+      "search": 1,
+      "group": "切片",
+      "status": true,
+      "type": 0,
+      "id": "62",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -900,6 +872,34 @@
       "key": "豆豆资源",
       "name": "豆豆资源",
       "api": "https://cfkua.wokaotianshi.eu.org/https://api.douapi.cc/api.php/provide/vod/at/xml",
+      "playUrl": "",
+      "search": 1,
+      "group": "切片",
+      "status": true,
+      "type": 0,
+      "id": "63",
+      "isActive": true,
+      "resource": "",
+      "download": ""
+    },
+    {
+      "key": "索尼资源",
+      "name": "索尼资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://suoniapi.com/api.php/provide/vod/at/xml",
+      "playUrl": "",
+      "search": 1,
+      "group": "切片",
+      "status": true,
+      "type": 0,
+      "id": "64",
+      "isActive": true,
+      "resource": "",
+      "download": ""
+    },
+    {
+      "key": "老色P资源",
+      "name": "老色P资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://apilsbzy1.com/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -925,20 +925,6 @@
       "download": ""
     },
     {
-      "key": "老色P资源",
-      "name": "老色P资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://apilsbzy1.com/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "67",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
       "key": "番号资源",
       "name": "番号资源",
       "api": "https://cfkua.wokaotianshi.eu.org/http://fhapi9.com/api.php/provide/vod/at/xml",
@@ -947,7 +933,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "68",
+      "id": "67",
       "isActive": true,
       "resource": "",
       "download": ""
