@@ -519,9 +519,9 @@
       "download": ""
     },
     {
-      "key": "母鸡资源",
-      "name": "母鸡资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://mujiziyuan00.com/api.php/provide/vod/at/xml",
+      "key": "厂长资源",
+      "name": "厂长资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://api.changzhang.tv/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -547,34 +547,6 @@
       "download": ""
     },
     {
-      "key": "厂长资源",
-      "name": "厂长资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://api.changzhang.tv/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "40",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
-      "key": "西瓜资源",
-      "name": "西瓜资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.xgzyapi.com/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "41",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
       "key": "无水印资源",
       "name": "无水印资源",
       "api": "https://cfkua.wokaotianshi.eu.org/https://api.wsyzy.net/api.php/provide/vod/at/xml",
@@ -583,7 +555,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "42",
+      "id": "40",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -597,15 +569,43 @@
       "group": "切片",
       "status": true,
       "type": 0,
+      "id": "41",
+      "isActive": true,
+      "resource": "",
+      "download": ""
+    },
+    {
+      "key": "西瓜资源",
+      "name": "西瓜资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.xgzyapi.com/api.php/provide/vod/at/xml",
+      "playUrl": "",
+      "search": 1,
+      "group": "切片",
+      "status": true,
+      "type": 0,
+      "id": "42",
+      "isActive": true,
+      "resource": "",
+      "download": ""
+    },
+    {
+      "key": "母鸡资源",
+      "name": "母鸡资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://mujiziyuan00.com/api.php/provide/vod/at/xml",
+      "playUrl": "",
+      "search": 1,
+      "group": "切片",
+      "status": true,
+      "type": 0,
       "id": "43",
       "isActive": true,
       "resource": "",
       "download": ""
     },
     {
-      "key": "快车资源",
-      "name": "快车资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.kuaichezy.org/api.php/provide/vod/at/xml",
+      "key": "索尼资源",
+      "name": "索尼资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://suoniapi.com/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -617,9 +617,9 @@
       "download": ""
     },
     {
-      "key": "新浪资源",
-      "name": "新浪资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://api.xinlangapi.com/provide/vod/at/xml",
+      "key": "快车资源",
+      "name": "快车资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.kuaichezy.org/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -645,9 +645,9 @@
       "download": ""
     },
     {
-      "key": "极品资源",
-      "name": "极品资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://jipinvip1.com/api.php/provide/vod/at/xml",
+      "key": "嘿嘿资源",
+      "name": "嘿嘿资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://api.heiapi.cc/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -659,9 +659,9 @@
       "download": ""
     },
     {
-      "key": "精品98",
-      "name": "精品98",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://jp98.vip/api.php/provide/vod/at/xml",
+      "key": "极品资源",
+      "name": "极品资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://jipinvip1.com/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -673,9 +673,9 @@
       "download": ""
     },
     {
-      "key": "嘿嘿资源",
-      "name": "嘿嘿资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://api.heiapi.cc/api.php/provide/vod/at/xml",
+      "key": "精品98",
+      "name": "精品98",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://jp98.vip/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -715,9 +715,9 @@
       "download": ""
     },
     {
-      "key": "红楼资源",
-      "name": "红楼资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://www.hlzyapi.vip/api.php/provide/vod/at/xml",
+      "key": "黑料资源",
+      "name": "黑料资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://heiliaozyapi.com/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -729,9 +729,9 @@
       "download": ""
     },
     {
-      "key": "黑料资源",
-      "name": "黑料资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://heiliaozyapi.com/api.php/provide/vod/at/xml",
+      "key": "黄色仓库",
+      "name": "黄色仓库",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://hsckzy888.com/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -757,9 +757,9 @@
       "download": ""
     },
     {
-      "key": "黄色仓库",
-      "name": "黄色仓库",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://hsckzy888.com/api.php/provide/vod/at/xml",
+      "key": "桃花资源",
+      "name": "桃花资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://thzy1.me/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -771,29 +771,15 @@
       "download": ""
     },
     {
-      "key": "桃花资源",
-      "name": "桃花资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://thzy1.me/api.php/provide/vod/at/xml",
+      "key": "jkun资源",
+      "name": "jkun资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://jkunzyapi.com/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
       "status": true,
       "type": 0,
       "id": "56",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
-      "key": "CK伦理资源",
-      "name": "CK伦理资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://ckzy.me/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "57",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -807,15 +793,29 @@
       "group": "切片",
       "status": true,
       "type": 0,
+      "id": "57",
+      "isActive": true,
+      "resource": "",
+      "download": ""
+    },
+    {
+      "key": "搜av资源",
+      "name": "搜av资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://api.souavzyw.net/api.php/provide/vod/at/xml",
+      "playUrl": "",
+      "search": 1,
+      "group": "切片",
+      "status": true,
+      "type": 0,
       "id": "58",
       "isActive": true,
       "resource": "",
       "download": ""
     },
     {
-      "key": "大奶子资源",
-      "name": "大奶子资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://apidanaizi.com/api.php/provide/vod/at/xml",
+      "key": "豆豆资源",
+      "name": "豆豆资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://api.douapi.cc/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -841,9 +841,9 @@
       "download": ""
     },
     {
-      "key": "搜av资源",
-      "name": "搜av资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://api.souavzyw.net/api.php/provide/vod/at/xml",
+      "key": "红楼资源",
+      "name": "红楼资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://www.hlzyapi.vip/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -855,9 +855,9 @@
       "download": ""
     },
     {
-      "key": "jkun资源",
-      "name": "jkun资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://jkunzyapi.com/api.php/provide/vod/at/xml",
+      "key": "CK伦理资源",
+      "name": "CK伦理资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://ckzy.me/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -869,9 +869,9 @@
       "download": ""
     },
     {
-      "key": "豆豆资源",
-      "name": "豆豆资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://api.douapi.cc/api.php/provide/vod/at/xml",
+      "key": "新浪资源",
+      "name": "新浪资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://api.xinlangapi.com/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -883,9 +883,9 @@
       "download": ""
     },
     {
-      "key": "索尼资源",
-      "name": "索尼资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://suoniapi.com/api.php/provide/vod/at/xml",
+      "key": "老色P资源",
+      "name": "老色P资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://apilsbzy1.com/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -897,9 +897,9 @@
       "download": ""
     },
     {
-      "key": "老色P资源",
-      "name": "老色P资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/https://apilsbzy1.com/api.php/provide/vod/at/xml",
+      "key": "番号资源",
+      "name": "番号资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/http://fhapi9.com/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",
@@ -925,9 +925,9 @@
       "download": ""
     },
     {
-      "key": "番号资源",
-      "name": "番号资源",
-      "api": "https://cfkua.wokaotianshi.eu.org/http://fhapi9.com/api.php/provide/vod/at/xml",
+      "key": "大奶子资源",
+      "name": "大奶子资源",
+      "api": "https://cfkua.wokaotianshi.eu.org/https://apidanaizi.com/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
       "group": "切片",

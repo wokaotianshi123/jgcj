@@ -222,27 +222,15 @@
     "useInSearchAll": true
   },
   {
-    "key": "母鸡资源",
-    "name": "母鸡资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://mujiziyuan00.com/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
-    "key": "樱花资源",
-    "name": "樱花资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://m3u8.apiyhzy.com/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
     "key": "厂长资源",
     "name": "厂长资源",
     "api": "https://cfkua.wokaotianshi.eu.org/https://api.changzhang.tv/api.php/provide/vod/at/xml",
     "useInSearchAll": true
   },
   {
-    "key": "西瓜资源",
-    "name": "西瓜资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.xgzyapi.com/api.php/provide/vod/at/xml",
+    "key": "樱花资源",
+    "name": "樱花资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://m3u8.apiyhzy.com/api.php/provide/vod/at/xml",
     "useInSearchAll": true
   },
   {
@@ -258,21 +246,39 @@
     "useInSearchAll": true
   },
   {
+    "key": "西瓜资源",
+    "name": "西瓜资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.xgzyapi.com/api.php/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
+    "key": "母鸡资源",
+    "name": "母鸡资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://mujiziyuan00.com/api.php/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
+    "key": "索尼资源",
+    "name": "索尼资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://suoniapi.com/api.php/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
     "key": "快车资源",
     "name": "快车资源",
     "api": "https://cfkua.wokaotianshi.eu.org/https://caiji.kuaichezy.org/api.php/provide/vod/at/xml",
     "useInSearchAll": true
   },
   {
-    "key": "新浪资源",
-    "name": "新浪资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://api.xinlangapi.com/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
     "key": "金鹰资源",
     "name": "金鹰资源",
     "api": "https://cfkua.wokaotianshi.eu.org/https://jyzyapi.com/api/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
+    "key": "嘿嘿资源",
+    "name": "嘿嘿资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://api.heiapi.cc/api.php/provide/vod/at/xml",
     "useInSearchAll": true
   },
   {
@@ -288,12 +294,6 @@
     "useInSearchAll": true
   },
   {
-    "key": "嘿嘿资源",
-    "name": "嘿嘿资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://api.heiapi.cc/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
     "key": "免费资源站",
     "name": "免费资源站",
     "api": "https://cfkua.wokaotianshi.eu.org/https://yuanlib.com/api.php/provide/vod/at/xml",
@@ -306,21 +306,9 @@
     "useInSearchAll": true
   },
   {
-    "key": "红楼资源",
-    "name": "红楼资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://www.hlzyapi.vip/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
     "key": "黑料资源",
     "name": "黑料资源",
     "api": "https://cfkua.wokaotianshi.eu.org/https://heiliaozyapi.com/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
-    "key": "小鸡资源",
-    "name": "小鸡资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://api.xjzyapi.com/api/provide/vod/at/xml",
     "useInSearchAll": true
   },
   {
@@ -330,39 +318,15 @@
     "useInSearchAll": true
   },
   {
+    "key": "小鸡资源",
+    "name": "小鸡资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://api.xjzyapi.com/api/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
     "key": "桃花资源",
     "name": "桃花资源",
     "api": "https://cfkua.wokaotianshi.eu.org/https://thzy1.me/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
-    "key": "CK伦理资源",
-    "name": "CK伦理资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://ckzy.me/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
-    "key": "杏吧资源",
-    "name": "杏吧资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://xingba111.com/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
-    "key": "大奶子资源",
-    "name": "大奶子资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://apidanaizi.com/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
-    "key": "奥斯卡资源",
-    "name": "奥斯卡资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://aosikazy1.com/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
-    "key": "搜av资源",
-    "name": "搜av资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://api.souavzyw.net/api.php/provide/vod/at/xml",
     "useInSearchAll": true
   },
   {
@@ -372,15 +336,45 @@
     "useInSearchAll": true
   },
   {
+    "key": "杏吧资源",
+    "name": "杏吧资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://xingba111.com/api.php/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
+    "key": "搜av资源",
+    "name": "搜av资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://api.souavzyw.net/api.php/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
     "key": "豆豆资源",
     "name": "豆豆资源",
     "api": "https://cfkua.wokaotianshi.eu.org/https://api.douapi.cc/api.php/provide/vod/at/xml",
     "useInSearchAll": true
   },
   {
-    "key": "索尼资源",
-    "name": "索尼资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/https://suoniapi.com/api.php/provide/vod/at/xml",
+    "key": "奥斯卡资源",
+    "name": "奥斯卡资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://aosikazy1.com/api.php/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
+    "key": "红楼资源",
+    "name": "红楼资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://www.hlzyapi.vip/api.php/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
+    "key": "CK伦理资源",
+    "name": "CK伦理资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://ckzy.me/api.php/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
+    "key": "新浪资源",
+    "name": "新浪资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://api.xinlangapi.com/provide/vod/at/xml",
     "useInSearchAll": true
   },
   {
@@ -390,15 +384,21 @@
     "useInSearchAll": true
   },
   {
+    "key": "番号资源",
+    "name": "番号资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/http://fhapi9.com/api.php/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
     "key": "乐播资源",
     "name": "乐播资源",
     "api": "https://cfkua.wokaotianshi.eu.org/https://lbapi9.com/api.php/provide/vod/at/xml",
     "useInSearchAll": true
   },
   {
-    "key": "番号资源",
-    "name": "番号资源",
-    "api": "https://cfkua.wokaotianshi.eu.org/http://fhapi9.com/api.php/provide/vod/at/xml",
+    "key": "大奶子资源",
+    "name": "大奶子资源",
+    "api": "https://cfkua.wokaotianshi.eu.org/https://apidanaizi.com/api.php/provide/vod/at/xml",
     "useInSearchAll": true
   }
 ]
