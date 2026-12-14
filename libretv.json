@@ -17,10 +17,6 @@
       "name": "星夜资源站采集接口",
       "api": "https://xyezy.com/api.php/provide/vod"
     },
-    "be30": {
-      "name": "新芒果资源站采集接口",
-      "api": "https://caiji.mgzyapi.com/api.php/provide/vod"
-    },
     "0830": {
       "name": "黑料资源网采集接口大全",
       "api": "https://www.heiliaozyapi.com/api.php/provide/vod"

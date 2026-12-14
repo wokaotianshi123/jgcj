@@ -1,7 +1,7 @@
 {
   "format": "duanju-custom-sources",
   "version": 1,
-  "count": 37,
+  "count": 36,
   "sites": [
     {
       "name": "茅台资源站采集接口",
@@ -24,12 +24,6 @@
     {
       "name": "星夜资源站采集接口",
       "url": "https://xyezy.com/api.php/provide/vod/at/xml",
-      "rule": "",
-      "type": "json"
-    },
-    {
-      "name": "新芒果资源站采集接口",
-      "url": "https://caiji.mgzyapi.com/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },

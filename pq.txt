@@ -2,7 +2,6 @@
 如意资源网采集接口,https://www.yszzq.com/ziyuan/api/205.html
 维密资源站采集接口,https://www.yszzq.com/ziyuan/api/257.html
 星夜资源站采集接口,https://www.yszzq.com/ziyuan/api/254.html
-新芒果资源站采集接口,https://www.yszzq.com/ziyuan/api/251.html
 巨量资源网采集接口,https://www.yszzq.com/ziyuan/api/250.html
 影剧资源网采集接口,https://www.yszzq.com/ziyuan/api/240.html
 黑料资源网采集接口大全,https://www.yszzq.com/ziyuan/api/233.html

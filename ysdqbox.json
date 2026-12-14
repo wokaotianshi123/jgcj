@@ -37,15 +37,6 @@
   },
   {
     "type": "",
-    "sourceName": "新芒果资源站采集接口",
-    "baseUrl": "",
-    "apiUrl": "https://caiji.mgzyapi.com/api.php/provide/vod/at/xml",
-    "searchUrl": "",
-    "detailUrl": "",
-    "parserUrl": ""
-  },
-  {
-    "type": "",
     "sourceName": "黑料资源网采集接口大全",
     "baseUrl": "",
     "apiUrl": "https://www.heiliaozyapi.com/api.php/provide/vod/at/xml",
