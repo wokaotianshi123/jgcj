@@ -3,7 +3,7 @@
     "type": "",
     "sourceName": "茅台资源站采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://caiji.maotaizy.cc/api.php/provide/vod/at/xml",
+    "apiUrl": "https://caiji.maotaizy.cc/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -12,7 +12,7 @@
     "type": "",
     "sourceName": "如意资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://cj.rycjapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://cj.rycjapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -21,7 +21,7 @@
     "type": "",
     "sourceName": "维密资源站采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://api.weimi11.xyz/api.php/provide/vod/at/xml",
+    "apiUrl": "https://api.weimi11.xyz/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -30,7 +30,7 @@
     "type": "",
     "sourceName": "星夜资源站采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://xyezy.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://xyezy.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -39,7 +39,7 @@
     "type": "",
     "sourceName": "新芒果资源站采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://caiji.mgzyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://caiji.mgzyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -48,7 +48,7 @@
     "type": "",
     "sourceName": "黑料资源网采集接口大全",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://www.heiliaozyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://www.heiliaozyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -57,7 +57,7 @@
     "type": "",
     "sourceName": "红牛资源采集地址",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://www.hongniuzy2.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://www.hongniuzy2.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -66,7 +66,7 @@
     "type": "",
     "sourceName": "光速资源站采集接口地址",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://api.guangsuapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://api.guangsuapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -75,7 +75,7 @@
     "type": "",
     "sourceName": "速播资源采集规则地址",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://subocj.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://subocj.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -84,7 +84,7 @@
     "type": "",
     "sourceName": "豪华资源网采集接口地址",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://hhzyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://hhzyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -93,7 +93,7 @@
     "type": "",
     "sourceName": "虎牙资源采集网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://www.huyaapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://www.huyaapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -102,7 +102,7 @@
     "type": "",
     "sourceName": "爱奇艺资源站采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://www.iqiyizyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://www.iqiyizyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -111,7 +111,7 @@
     "type": "",
     "sourceName": "豆瓣资源采集站采集接口大全",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://caiji.dbzy5.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://caiji.dbzy5.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -120,7 +120,7 @@
     "type": "",
     "sourceName": "奶香香资源站采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://Naixxzy.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://Naixxzy.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -129,7 +129,7 @@
     "type": "",
     "sourceName": "魔都动漫资源采集网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://www.mdzyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://www.mdzyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -138,7 +138,7 @@
     "type": "",
     "sourceName": "奥斯卡资源API采集接口大全",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://aosikazy.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://aosikazy.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -147,7 +147,7 @@
     "type": "",
     "sourceName": "玉兔资源采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://apiyutu.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://apiyutu.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -156,7 +156,7 @@
     "type": "",
     "sourceName": "ikun资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://ikunzyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://ikunzyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -165,7 +165,7 @@
     "type": "",
     "sourceName": "猫眼资源站采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://api.maoyanapi.top/api.php/provide/vod/at/xml",
+    "apiUrl": "https://api.maoyanapi.top/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -174,7 +174,7 @@
     "type": "",
     "sourceName": "OK资源采集网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/http://api.okzyw.net/api.php/provide/vod/at/xml",
+    "apiUrl": "http://api.okzyw.net/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -183,7 +183,7 @@
     "type": "",
     "sourceName": "U酷资源网采集地址",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://api.ukuapi88.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://api.ukuapi88.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -192,7 +192,7 @@
     "type": "",
     "sourceName": "量子资源网资源采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://cj.lziapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://cj.lziapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -201,7 +201,7 @@
     "type": "",
     "sourceName": "最大资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://api.zuidapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://api.zuidapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -210,7 +210,7 @@
     "type": "",
     "sourceName": "天涯影视资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://tyyszyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://tyyszyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -219,7 +219,7 @@
     "type": "",
     "sourceName": "电影天堂采集综合资源接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/http://caiji.dyttzyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -228,7 +228,7 @@
     "type": "",
     "sourceName": "百度资源采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://api.apibdzy.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://api.apibdzy.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -237,7 +237,7 @@
     "type": "",
     "sourceName": "鸭鸭丫丫资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://cj.yayazy.net/api.php/provide/vod/at/xml",
+    "apiUrl": "https://cj.yayazy.net/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -246,7 +246,7 @@
     "type": "",
     "sourceName": "牛牛资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://api.niuniuzy.me/api.php/provide/vod/at/xml",
+    "apiUrl": "https://api.niuniuzy.me/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -255,7 +255,7 @@
     "type": "",
     "sourceName": "360资源站采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://360zyzz.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://360zyzz.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -264,7 +264,7 @@
     "type": "",
     "sourceName": "极速资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://jszyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://jszyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -273,7 +273,7 @@
     "type": "",
     "sourceName": "暴风资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://bfzyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://bfzyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -282,7 +282,7 @@
     "type": "",
     "sourceName": "大地资源采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://dadiapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://dadiapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -291,7 +291,7 @@
     "type": "",
     "sourceName": "非凡资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/http://api.ffzyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "http://api.ffzyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -300,7 +300,7 @@
     "type": "",
     "sourceName": "麒麟资源站全站采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/http://www.qilinzyz.com/api.php/provide/vod/at/xml",
+    "apiUrl": "http://www.qilinzyz.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -309,7 +309,7 @@
     "type": "",
     "sourceName": "无尽资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://api.wujinapi.me/api.php/provide/vod/at/xml",
+    "apiUrl": "https://api.wujinapi.me/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -318,7 +318,7 @@
     "type": "",
     "sourceName": "久久热资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://99reapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://99reapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
@@ -327,7 +327,7 @@
     "type": "",
     "sourceName": "极品资源网采集接口",
     "baseUrl": "",
-    "apiUrl": "https://cfkua.wokaotianshi.eu.org/https://jipinzyapi.com/api.php/provide/vod/at/xml",
+    "apiUrl": "https://jipinzyapi.com/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""

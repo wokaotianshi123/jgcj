@@ -6,15 +6,32 @@ zh.py  二合一版本
 2. 新增 libretv.json（yuan.json）
 3. 修复 hongguo.json 格式，sites 为对象数组
 源文件统一使用 maqu.txt
+
+【代理前缀已移除】
+  所有生成的接口地址都直接指向源站真实地址：
+    https://<源站域名><前缀>/provide/vod/at/xml
+  不再拼接 cfkua.wokaotianshi.eu.org 这类中转前缀（PROXY = ''）。
+
+【裁剪兼容两种接口前缀】
+  - https://host/api/provide/vod/at/xml
+  - https://host/api.php/provide/vod/at/xml
+  两种地址都会被正确拆出 (scheme+host, 前缀)，再按源站真实前缀重建，
+  保证 juliang 这类 /api/ 站点不会被错拼成 /api.php/，也不会出现双斜杠。
 """
 import json
 import pathlib
 import itertools
 import random
 import string
+import re
 
 # ---------- 通用配置 ----------
 SRC = 'maqu.txt'
+
+# 代理前缀已移除：输出直接使用源站真实地址，不再拼接任何中转前缀。
+# 如需临时恢复代理，只改这一行即可（例如 PROXY = 'https://cfkua.wokaotianshi.eu.org/'）。
+PROXY = ''
+
 used_key = set()          # 用于生成不重复随机 key
 
 def uid() -> str:
@@ -24,6 +41,39 @@ def uid() -> str:
         if s not in used_key:
             used_key.add(s)
             return s
+
+# 同时识别 /api/ 与 /api.php/ 两种前缀，截出 scheme+host 与 前缀
+#   例：https://hhzyapi.com/api.php/provide/vod/at/xml -> host=https://hhzyapi.com  prefix=api.php
+#       https://api.juliang.live/api/provide/vod/at/xml   -> host=https://api.juliang.live  prefix=api
+_PREFIX_RE = re.compile(r'(https?://[^/]+)/(api\.php|api)(?=/provide/vod)', re.I)
+# 历史遗留的代理前缀，仅用于剥掉旧数据里的中转前缀，不参与生成
+_LEGACY_PROXY_RE = re.compile(r'^(?:https?://)?cfkua\.wokaotianshi\.eu\.org/+', re.I)
+
+
+def strip_proxy(url):
+    """去掉旧数据里可能残留的代理前缀，保证输入是源站真实地址。"""
+    return _LEGACY_PROXY_RE.sub('', url.strip())
+
+
+def parse_api(api_url):
+    """把一个接口地址拆成 (scheme+host, 前缀)。
+    匹配不到接口路径时退化为只返回 scheme+host，prefix=''。"""
+    api_url = strip_proxy(api_url)
+    m = _PREFIX_RE.search(api_url)
+    if m:
+        return m.group(1), m.group(2).lower()
+    m2 = re.match(r'(https?://[^/]+)', api_url, re.I)
+    return (m2.group(1) if m2 else api_url.rstrip('/')), ''
+
+
+def build_api(api_url, suffix='/provide/vod/at/xml'):
+    """构造最终接口地址：PROXY + host + '/' + prefix + suffix。
+    PROXY 为空字符串，所以结果就是源站真实地址。"""
+    host, prefix = parse_api(api_url)
+    if prefix:
+        return PROXY + host + '/' + prefix + suffix
+    return PROXY + host + suffix
+
 
 # 全局存储解析好的列表，只读取一次文件
 source_list = []
@@ -46,14 +96,11 @@ yuan_api_site = {}
 hongguo_sites_list = []  # 改成数组，直接存放 {name,url}
 
 for name, api_url in source_list:
-    # 统一裁剪
-    cut_url = api_url.rsplit('api.php/provide/vod/at/xml', 1)[0]
-
     # 1. zyvying
     data_list_for_converted.append({
         "key": name,
         "name": name,
-        "api": 'https://cfkua.wokaotianshi.eu.org/' + cut_url + '/api.php/provide/vod/at/xml',
+        "api": build_api(api_url, '/provide/vod/at/xml'),
         "useInSearchAll": True
     })
     # 2. zytvbox
@@ -61,7 +108,7 @@ for name, api_url in source_list:
         "key": name,
         "name": name,
         "type": 1,
-        "api": 'https://cfkua.wokaotianshi.eu.org/' + cut_url + 'api.php/provide/vod/',
+        "api": build_api(api_url, '/provide/vod/'),
         "searchable": 1,
         "recordable": 0
     })
@@ -70,7 +117,7 @@ for name, api_url in source_list:
         "type": "",
         "sourceName": name,
         "baseUrl": "",
-        "apiUrl": 'https://cfkua.wokaotianshi.eu.org/' + cut_url + 'api.php/provide/vod/at/xml',
+        "apiUrl": build_api(api_url, '/provide/vod/at/xml'),
         "searchUrl": "",
         "detailUrl": "",
         "parserUrl": ""
@@ -79,7 +126,7 @@ for name, api_url in source_list:
     data_list_for_zypcbox.append({
         "key": name,
         "name": name,
-        "api": 'https://cfkua.wokaotianshi.eu.org/' + cut_url + 'api.php/provide/vod/at/xml',
+        "api": build_api(api_url, '/provide/vod/at/xml'),
         "playUrl": "",
         "search": 1,
         "group": "切片",
@@ -91,15 +138,16 @@ for name, api_url in source_list:
         "download": ""
     })
 
-    # libretv.json（原yuan.json）
-    yuan_cut = api_url.rsplit('/at/xml', 1)[0]
+    # libretv.json（原yuan.json）：取 host+prefix+/provide/vod（不含 at/xml）
+    host, prefix = parse_api(api_url)
+    yuan_cut = (host + '/' + prefix) if prefix else host
+    yuan_cut = yuan_cut + '/provide/vod'
     yuan_api_site[uid()] = {"name": name, "api": yuan_cut}
 
-    # hongguo.json 【重点修改】直接append对象到数组
-    hongguo_cut = api_url.rsplit('/api.php/provide/vod/at/xml', 1)[0]
+    # hongguo.json：【重点修改】直接append对象到数组，地址不带代理前缀
     hongguo_sites_list.append({
         "name": name,
-        "url": 'https://cfkua.wokaotianshi.eu.org/' + hongguo_cut + '/api.php/provide/vod/at/xml',
+        "url": build_api(api_url, '/provide/vod/at/xml'),
         "rule": "",
         "type": "json"
     })

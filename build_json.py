@@ -22,6 +22,10 @@ build_json.py —— 统一采集源生成器
   以「接口地址」为准，去掉代理前缀、协议、尾部斜杠后比较；同一接口只保留
   第一次出现的名称。两个源站的重合站点（约 21 个）因此只会出现一次。
 
+输出地址规则：
+  所有生成的链接都直接指向源站真实地址（https://<源站域名>/<前缀>/provide/vod...），
+  不再拼接 cfkua.wokaotianshi.eu.org 这类代理前缀；PROXY 常量为空字符串。
+
 用法：
     python build_json.py                       # 默认读 maqu.txt + maqu1.txt
     python build_json.py A.txt B.txt           # 自定义源文件路径
@@ -35,7 +39,14 @@ import sys
 
 # ---------- 通用配置 ----------
 DEFAULT_SOURCES = ('maqu.txt', 'maqu1.txt')
-PROXY = 'https://cfkua.wokaotianshi.eu.org/'
+
+# 代理前缀已移除：所有最终结果直接使用源站真实地址，不再拼接任何中转前缀。
+# 如需临时恢复代理，只改这一行即可（例如 PROXY = 'https://cfkua.wokaotianshi.eu.org/'）。
+PROXY = ''
+
+# 历史遗留的代理前缀，仅用于归一化去重（读取旧数据时剥掉），不参与生成。
+LEGACY_PROXY_RE = re.compile(
+    r'^(?:https?://)?cfkua\.wokaotianshi\.eu\.org/+', re.I)
 
 # 同时识别 /api/ 与 /api.php/ 两种前缀
 #   https://hhzyapi.com/api.php/provide/vod/at/xml -> host=https://hhzyapi.com prefix=api.php
@@ -54,7 +65,10 @@ def parse_api(api_url):
 
 
 def build_api(api_url, suffix='/provide/vod/at/xml'):
-    """构造代理地址：PROXY + host + '/' + prefix + suffix。"""
+    """构造最终接口地址：PROXY + host + '/' + prefix + suffix。
+
+    PROXY 默认为空字符串，因此输出就是源站真实地址，不带任何代理前缀。
+    """
     host, prefix = parse_api(api_url)
     if prefix:
         return PROXY + host + '/' + prefix + suffix
@@ -64,8 +78,8 @@ def build_api(api_url, suffix='/provide/vod/at/xml'):
 def normalize(api_url):
     """归一化接口地址用于去重：去代理前缀、去协议、去尾部斜杠、小写。"""
     url = api_url.strip().rstrip('/').lower()
+    url = LEGACY_PROXY_RE.sub('', url)
     url = re.sub(r'^https?://', '', url)
-    url = re.sub(r'^cfkua\.wokaotianshi\.eu\.org/', '', url)
     return url
 
 

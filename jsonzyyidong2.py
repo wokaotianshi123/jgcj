@@ -22,7 +22,10 @@ import re
 
 # ---------- 通用配置 ----------
 SRC = 'maqu1.txt'
-PROXY = 'https://cfkua.wokaotianshi.eu.org/'
+
+# 代理前缀已移除：输出直接使用源站真实地址，不再拼接任何中转前缀。
+# 如需临时恢复代理，只改这一行即可（例如 PROXY = 'https://cfkua.wokaotianshi.eu.org/'）。
+PROXY = ''
 
 used_key = set()          # 用于生成不重复随机 key
 
@@ -38,11 +41,19 @@ def uid() -> str:
 #   例：https://hhzyapi.com/api.php/provide/vod/at/xml -> host=https://hhzyapi.com  prefix=api.php
 #       https://api.juliang.live/api/provide/vod/at/xml   -> host=https://api.juliang.live  prefix=api
 _PREFIX_RE = re.compile(r'(https?://[^/]+)/(api\.php|api)(?=/provide/vod)', re.I)
+# 历史遗留的代理前缀，仅用于剥掉旧数据里的中转前缀，不参与生成
+_LEGACY_PROXY_RE = re.compile(r'^(?:https?://)?cfkua\.wokaotianshi\.eu\.org/+', re.I)
+
+
+def strip_proxy(url):
+    """去掉旧数据里可能残留的代理前缀，保证输入是源站真实地址。"""
+    return _LEGACY_PROXY_RE.sub('', url.strip())
 
 
 def parse_api(api_url):
     """把一个接口地址拆成 (scheme+host, 前缀)。
     匹配不到接口路径时退化为只返回 scheme+host，prefix=''。"""
+    api_url = strip_proxy(api_url)
     m = _PREFIX_RE.search(api_url)
     if m:
         return m.group(1), m.group(2).lower()
@@ -51,8 +62,9 @@ def parse_api(api_url):
 
 
 def build_api(api_url, suffix='/provide/vod/at/xml'):
-    """构造代理地址：PROXY + host + '/' + prefix + suffix
-    suffix 默认带 at/xml；zytvbox 用 '/provide/vod/' 即可。"""
+    """构造最终接口地址：PROXY + host + '/' + prefix + suffix
+    PROXY 为空字符串，所以结果就是源站真实地址；suffix 默认带 at/xml，
+    zytvbox 用 '/provide/vod/' 即可。"""
     host, prefix = parse_api(api_url)
     if prefix:
         return PROXY + host + '/' + prefix + suffix
