@@ -322,5 +322,374 @@
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "巨量资源",
+    "baseUrl": "",
+    "apiUrl": "https://api.juliang.live/api/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "芒果资源",
+    "baseUrl": "",
+    "apiUrl": "https://caiji.mgzyapi.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "吉吉资源",
+    "baseUrl": "",
+    "apiUrl": "https://caiji.jjzyapi.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "樱花资源",
+    "baseUrl": "",
+    "apiUrl": "https://m3u8.apiyhzy.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "母鸡资源",
+    "baseUrl": "",
+    "apiUrl": "https://mujiziyuan00.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "天涯资源",
+    "baseUrl": "",
+    "apiUrl": "https://ty.tyyszy5.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "西瓜资源",
+    "baseUrl": "",
+    "apiUrl": "https://caiji.xgzyapi.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "无水印资源",
+    "baseUrl": "",
+    "apiUrl": "https://api.wsyzy.net/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "爱奇艺影视",
+    "baseUrl": "",
+    "apiUrl": "https://iqiyizyapi.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "电影天堂资源",
+    "baseUrl": "",
+    "apiUrl": "https://api.dyttcj.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "索尼资源",
+    "baseUrl": "",
+    "apiUrl": "https://suoniapi.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "暴风资源",
+    "baseUrl": "",
+    "apiUrl": "https://apibfzy.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "快车资源",
+    "baseUrl": "",
+    "apiUrl": "https://caiji.kuaichezy.org/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "新浪资源",
+    "baseUrl": "",
+    "apiUrl": "https://api.xinlangapi.me/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "金鹰资源",
+    "baseUrl": "",
+    "apiUrl": "https://jyzyapi.com/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "免费资源站",
+    "baseUrl": "",
+    "apiUrl": "https://yuanlib.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "嘿嘿资源",
+    "baseUrl": "",
+    "apiUrl": "https://api.heiapi.cc/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "火速资源",
+    "baseUrl": "",
+    "apiUrl": "https://api.huosuapi.cc/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "红楼资源",
+    "baseUrl": "",
+    "apiUrl": "https://www.hlzyapi.vip/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "极品资源",
+    "baseUrl": "",
+    "apiUrl": "https://jipinvip1.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "番茄资源",
+    "baseUrl": "",
+    "apiUrl": "https://fqzy.me/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "黑料资源",
+    "baseUrl": "",
+    "apiUrl": "https://heiliaozyapi.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "黄色仓库",
+    "baseUrl": "",
+    "apiUrl": "https://hsckzyapi.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "小鸡资源",
+    "baseUrl": "",
+    "apiUrl": "https://api.xjzyapi.com/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "桃花资源",
+    "baseUrl": "",
+    "apiUrl": "https://thzy1.me/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "CK伦理资源",
+    "baseUrl": "",
+    "apiUrl": "https://ckzy.me/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "杏吧资源",
+    "baseUrl": "",
+    "apiUrl": "https://api.xgbbk8.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "大奶子资源",
+    "baseUrl": "",
+    "apiUrl": "https://apidanaizi.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "搜av资源",
+    "baseUrl": "",
+    "apiUrl": "https://api.souavzyw.cc/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "奥斯卡资源",
+    "baseUrl": "",
+    "apiUrl": "https://aosikazy1.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "jkun资源",
+    "baseUrl": "",
+    "apiUrl": "https://jkunzyapi.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "滴滴资源网",
+    "baseUrl": "",
+    "apiUrl": "https://api.ddapi.cc/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "豆豆资源",
+    "baseUrl": "",
+    "apiUrl": "https://api.douapi.cc/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "精品x资源",
+    "baseUrl": "",
+    "apiUrl": "https://www.jingpinx.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "鲨鱼资源网",
+    "baseUrl": "",
+    "apiUrl": "https://shayuapi.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "辣椒资源",
+    "baseUrl": "",
+    "apiUrl": "https://apilj.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "森林资源",
+    "baseUrl": "",
+    "apiUrl": "https://slapibf.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "155资源",
+    "baseUrl": "",
+    "apiUrl": "https://155api.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "乐播资源",
+    "baseUrl": "",
+    "apiUrl": "https://lbapi9.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "老色P资源",
+    "baseUrl": "",
+    "apiUrl": "https://apilsbzy1.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
+    "sourceName": "番号资源",
+    "baseUrl": "",
+    "apiUrl": "http://fhapi9.com/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
   }
 ]
