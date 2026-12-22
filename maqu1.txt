@@ -5,6 +5,7 @@
 母鸡资源,https://mujiziyuan00.com/api.php/provide/vod/at/xml/
 天涯资源,https://ty.tyyszy5.com/api.php/provide/vod/at/xml/
 360资源,https://360zyzz.com/api.php/provide/vod/at/xml/
+最大资源,https://api.zuidapi.com/api.php/provide/vod/at/xml/
 ok资源站,http://api.okzyw.net/api.php/provide/vod/at/xml/
 西瓜资源,https://caiji.xgzyapi.com/api.php/provide/vod/at/xml/
 无水印资源,https://api.wsyzy.net/api.php/provide/vod/at/xml/
@@ -20,6 +21,7 @@ iKun资源,https://ikunzyapi.com/api.php/provide/vod/at/xml/
 极速资源,https://jszyapi.com/api.php/provide/vod/at/xml/
 暴风资源,https://apibfzy.com/api.php/provide/vod/at/xml/
 豪华资源,https://hhzyapi.com/api.php/provide/vod/at/xml/
+快车资源,https://caiji.kuaichezy.org/api.php/provide/vod/at/xml/
 速播资源,https://subocj.com/api.php/provide/vod/at/xml/
 新浪资源,https://api.xinlangapi.me/xinlangapi.php/provide/vod/at/xml/
 光速资源,https://api.guangsuapi.com/api.php/provide/vod/at/xml/
@@ -28,7 +30,6 @@ iKun资源,https://ikunzyapi.com/api.php/provide/vod/at/xml/
 魔都资源,https://www.mdzyapi.com/api.php/provide/vod/at/xml/
 金鹰资源,https://jyzyapi.com/provide/vod/at/xml/
 星夜资源站,https://xyezy.com/api.php/provide/vod/at/xml/
-免费资源站,https://yuanlib.com/api.php/provide/vod/at/xml/
 嘿嘿资源,https://api.heiapi.cc/api.php/provide/vod/at/xml/
 火速资源,https://api.huosuapi.cc/api.php/provide/vod/at/xml/
 红楼资源,https://www.hlzyapi.vip/api.php/provide/vod/at/xml/

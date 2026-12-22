@@ -292,6 +292,12 @@
       "type": "json"
     },
     {
+      "name": "快车资源",
+      "url": "https://caiji.kuaichezy.org/api.php/provide/vod/at/xml",
+      "rule": "",
+      "type": "json"
+    },
+    {
       "name": "新浪资源",
       "url": "https://api.xinlangapi.me/provide/vod/at/xml",
       "rule": "",
@@ -300,12 +306,6 @@
     {
       "name": "金鹰资源",
       "url": "https://jyzyapi.com/provide/vod/at/xml",
-      "rule": "",
-      "type": "json"
-    },
-    {
-      "name": "免费资源站",
-      "url": "https://yuanlib.com/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
