@@ -37,6 +37,7 @@ U酷资源网采集地址,https://www.yszzq.com/ziyuan/api/127.html
 非凡资源网采集接口,https://www.yszzq.com/ziyuan/api/186.html
 麒麟资源站全站采集接口,https://www.yszzq.com/ziyuan/api/192.html
 无尽资源网采集接口,https://www.yszzq.com/ziyuan/api/195.html
+失效嘿嘿资源站采集接口,https://www.yszzq.com/ziyuan/api/258.html
 失效看看资源采集接口,https://www.yszzq.com/ziyuan/api/253.html
 失效乐播资源采集接口,https://www.yszzq.com/ziyuan/api/249.html
 失效红楼资源网采集接口,https://www.yszzq.com/ziyuan/api/248.html
