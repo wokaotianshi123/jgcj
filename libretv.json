@@ -2,7 +2,7 @@
   "cache_time": 7200,
   "api_site": {
     "d55e": {
-      "name": "茅台资源站采集接口",
+      "name": "影剧资源网采集接口",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod"
     },
     "aa22": {
@@ -45,10 +45,6 @@
       "name": "爱奇艺资源站采集接口",
       "api": "https://www.iqiyizyapi.com/api.php/provide/vod"
     },
-    "7327": {
-      "name": "豆瓣资源采集站采集接口大全",
-      "api": "https://caiji.dbzy5.com/api.php/provide/vod"
-    },
     "4f2d": {
       "name": "奶香香资源站采集接口",
       "api": "https://Naixxzy.com/api.php/provide/vod"
@@ -68,10 +64,6 @@
     "1c39": {
       "name": "ikun资源网采集接口",
       "api": "https://ikunzyapi.com/api.php/provide/vod"
-    },
-    "706c": {
-      "name": "猫眼资源站采集接口",
-      "api": "https://api.maoyanapi.top/api.php/provide/vod"
     },
     "d4f6": {
       "name": "OK资源采集网采集接口",

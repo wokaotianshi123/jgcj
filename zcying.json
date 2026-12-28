@@ -1,7 +1,7 @@
 [
   {
-    "key": "茅台资源站采集接口",
-    "name": "茅台资源站采集接口",
+    "key": "影剧资源网采集接口",
+    "name": "影剧资源网采集接口",
     "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/xml",
     "useInSearchAll": true
   },
@@ -66,12 +66,6 @@
     "useInSearchAll": true
   },
   {
-    "key": "豆瓣资源采集站采集接口大全",
-    "name": "豆瓣资源采集站采集接口大全",
-    "api": "https://caiji.dbzy5.com/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
     "key": "奶香香资源站采集接口",
     "name": "奶香香资源站采集接口",
     "api": "https://Naixxzy.com/api.php/provide/vod/at/xml",
@@ -99,12 +93,6 @@
     "key": "ikun资源网采集接口",
     "name": "ikun资源网采集接口",
     "api": "https://ikunzyapi.com/api.php/provide/vod/at/xml",
-    "useInSearchAll": true
-  },
-  {
-    "key": "猫眼资源站采集接口",
-    "name": "猫眼资源站采集接口",
-    "api": "https://api.maoyanapi.top/api.php/provide/vod/at/xml",
     "useInSearchAll": true
   },
   {

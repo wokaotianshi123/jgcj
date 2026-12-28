@@ -1,10 +1,10 @@
 {
   "format": "duanju-custom-sources",
   "version": 1,
-  "count": 76,
+  "count": 74,
   "sites": [
     {
-      "name": "茅台资源站采集接口",
+      "name": "影剧资源网采集接口",
       "url": "https://caiji.maotaizy.cc/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
@@ -70,12 +70,6 @@
       "type": "json"
     },
     {
-      "name": "豆瓣资源采集站采集接口大全",
-      "url": "https://caiji.dbzy5.com/api.php/provide/vod/at/xml",
-      "rule": "",
-      "type": "json"
-    },
-    {
       "name": "奶香香资源站采集接口",
       "url": "https://Naixxzy.com/api.php/provide/vod/at/xml",
       "rule": "",
@@ -102,12 +96,6 @@
     {
       "name": "ikun资源网采集接口",
       "url": "https://ikunzyapi.com/api.php/provide/vod/at/xml",
-      "rule": "",
-      "type": "json"
-    },
-    {
-      "name": "猫眼资源站采集接口",
-      "url": "https://api.maoyanapi.top/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },

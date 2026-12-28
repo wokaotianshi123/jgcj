@@ -1,8 +1,7 @@
-茅台资源站采集接口,https://caiji.maotaizy.cc/api.php/provide/vod/at/xml/
+影剧资源网采集接口,https://caiji.maotaizy.cc/api.php/provide/vod/at/xml/
 如意资源网采集接口,https://cj.rycjapi.com/api.php/provide/vod/at/xml/
 维密资源站采集接口,https://api.weimi11.xyz/api.php/provide/vod/at/xml/
 星夜资源站采集接口,https://xyezy.com/api.php/provide/vod/at/xml/
-影剧资源网采集接口,https://caiji.maotaizy.cc/api.php/provide/vod/at/xml/
 黑料资源网采集接口大全,https://www.heiliaozyapi.com/api.php/provide/vod/at/xml/
 红牛资源采集地址,https://www.hongniuzy2.com/api.php/provide/vod/at/xml/
 光速资源站采集接口地址,https://api.guangsuapi.com/api.php/provide/vod/at/xml/
@@ -10,13 +9,11 @@
 豪华资源网采集接口地址,https://hhzyapi.com/api.php/provide/vod/at/xml/
 虎牙资源采集网采集接口,https://www.huyaapi.com/api.php/provide/vod/at/xml/
 爱奇艺资源站采集接口,https://www.iqiyizyapi.com/api.php/provide/vod/at/xml/
-豆瓣资源采集站采集接口大全,https://caiji.dbzy5.com/api.php/provide/vod/at/xml/
 奶香香资源站采集接口,https://Naixxzy.com/api.php/provide/vod/at/xml/
 魔都动漫资源采集网采集接口,https://www.mdzyapi.com/api.php/provide/vod/at/xml/
 奥斯卡资源API采集接口大全,https://aosikazy.com/api.php/provide/vod/at/xml/
 玉兔资源采集接口,https://apiyutu.com/api.php/provide/vod/at/xml/
 ikun资源网采集接口,https://ikunzyapi.com/api.php/provide/vod/at/xml/
-猫眼资源站采集接口,https://api.maoyanapi.top/api.php/provide/vod/at/xml/
 OK资源采集网采集接口,http://api.okzyw.net/api.php/provide/vod/at/xml/
 U酷资源网采集地址,https://api.ukuapi88.com/api.php/provide/vod/at/xml/
 量子资源网资源采集接口,https://cj.lziapi.com/api.php/provide/vod/at/xml/

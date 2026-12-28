@@ -1,8 +1,8 @@
 {
   "tbl_site": [
     {
-      "key": "茅台资源站采集接口",
-      "name": "茅台资源站采集接口",
+      "key": "影剧资源网采集接口",
+      "name": "影剧资源网采集接口",
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod/at/xml",
       "playUrl": "",
       "search": 1,
@@ -155,20 +155,6 @@
       "download": ""
     },
     {
-      "key": "豆瓣资源采集站采集接口大全",
-      "name": "豆瓣资源采集站采集接口大全",
-      "api": "https://caiji.dbzy5.com/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "12",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
       "key": "奶香香资源站采集接口",
       "name": "奶香香资源站采集接口",
       "api": "https://Naixxzy.com/api.php/provide/vod/at/xml",
@@ -177,7 +163,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "13",
+      "id": "12",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -191,7 +177,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "14",
+      "id": "13",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -205,7 +191,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "15",
+      "id": "14",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -219,7 +205,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "16",
+      "id": "15",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -233,21 +219,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "17",
-      "isActive": true,
-      "resource": "",
-      "download": ""
-    },
-    {
-      "key": "猫眼资源站采集接口",
-      "name": "猫眼资源站采集接口",
-      "api": "https://api.maoyanapi.top/api.php/provide/vod/at/xml",
-      "playUrl": "",
-      "search": 1,
-      "group": "切片",
-      "status": true,
-      "type": 0,
-      "id": "18",
+      "id": "16",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -261,7 +233,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "19",
+      "id": "17",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -275,7 +247,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "20",
+      "id": "18",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -289,7 +261,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "21",
+      "id": "19",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -303,7 +275,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "22",
+      "id": "20",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -317,7 +289,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "23",
+      "id": "21",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -331,7 +303,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "24",
+      "id": "22",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -345,7 +317,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "25",
+      "id": "23",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -359,7 +331,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "26",
+      "id": "24",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -373,7 +345,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "27",
+      "id": "25",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -387,7 +359,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "28",
+      "id": "26",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -401,7 +373,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "29",
+      "id": "27",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -415,7 +387,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "30",
+      "id": "28",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -429,7 +401,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "31",
+      "id": "29",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -443,7 +415,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "32",
+      "id": "30",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -457,7 +429,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "33",
+      "id": "31",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -471,7 +443,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "34",
+      "id": "32",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -485,7 +457,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "35",
+      "id": "33",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -499,7 +471,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "36",
+      "id": "34",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -513,7 +485,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "37",
+      "id": "35",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -527,7 +499,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "38",
+      "id": "36",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -541,7 +513,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "39",
+      "id": "37",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -555,7 +527,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "40",
+      "id": "38",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -569,7 +541,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "41",
+      "id": "39",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -583,7 +555,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "42",
+      "id": "40",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -597,7 +569,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "43",
+      "id": "41",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -611,7 +583,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "44",
+      "id": "42",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -625,7 +597,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "45",
+      "id": "43",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -639,7 +611,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "46",
+      "id": "44",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -653,7 +625,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "47",
+      "id": "45",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -667,7 +639,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "48",
+      "id": "46",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -681,7 +653,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "49",
+      "id": "47",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -695,7 +667,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "50",
+      "id": "48",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -709,7 +681,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "51",
+      "id": "49",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -723,7 +695,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "52",
+      "id": "50",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -737,7 +709,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "53",
+      "id": "51",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -751,7 +723,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "54",
+      "id": "52",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -765,7 +737,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "55",
+      "id": "53",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -779,7 +751,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "56",
+      "id": "54",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -793,7 +765,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "57",
+      "id": "55",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -807,7 +779,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "58",
+      "id": "56",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -821,7 +793,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "59",
+      "id": "57",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -835,7 +807,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "60",
+      "id": "58",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -849,7 +821,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "61",
+      "id": "59",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -863,7 +835,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "62",
+      "id": "60",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -877,7 +849,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "63",
+      "id": "61",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -891,7 +863,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "64",
+      "id": "62",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -905,7 +877,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "65",
+      "id": "63",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -919,7 +891,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "66",
+      "id": "64",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -933,7 +905,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "67",
+      "id": "65",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -947,7 +919,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "68",
+      "id": "66",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -961,7 +933,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "69",
+      "id": "67",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -975,7 +947,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "70",
+      "id": "68",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -989,7 +961,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "71",
+      "id": "69",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -1003,7 +975,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "72",
+      "id": "70",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -1017,7 +989,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "73",
+      "id": "71",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -1031,7 +1003,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "74",
+      "id": "72",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -1045,7 +1017,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "75",
+      "id": "73",
       "isActive": true,
       "resource": "",
       "download": ""
@@ -1059,7 +1031,7 @@
       "group": "切片",
       "status": true,
       "type": 0,
-      "id": "76",
+      "id": "74",
       "isActive": true,
       "resource": "",
       "download": ""

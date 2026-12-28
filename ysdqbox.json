@@ -1,7 +1,7 @@
 [
   {
     "type": "",
-    "sourceName": "茅台资源站采集接口",
+    "sourceName": "影剧资源网采集接口",
     "baseUrl": "",
     "apiUrl": "https://caiji.maotaizy.cc/api.php/provide/vod/at/xml",
     "searchUrl": "",
@@ -100,15 +100,6 @@
   },
   {
     "type": "",
-    "sourceName": "豆瓣资源采集站采集接口大全",
-    "baseUrl": "",
-    "apiUrl": "https://caiji.dbzy5.com/api.php/provide/vod/at/xml",
-    "searchUrl": "",
-    "detailUrl": "",
-    "parserUrl": ""
-  },
-  {
-    "type": "",
     "sourceName": "奶香香资源站采集接口",
     "baseUrl": "",
     "apiUrl": "https://Naixxzy.com/api.php/provide/vod/at/xml",
@@ -148,15 +139,6 @@
     "sourceName": "ikun资源网采集接口",
     "baseUrl": "",
     "apiUrl": "https://ikunzyapi.com/api.php/provide/vod/at/xml",
-    "searchUrl": "",
-    "detailUrl": "",
-    "parserUrl": ""
-  },
-  {
-    "type": "",
-    "sourceName": "猫眼资源站采集接口",
-    "baseUrl": "",
-    "apiUrl": "https://api.maoyanapi.top/api.php/provide/vod/at/xml",
     "searchUrl": "",
     "detailUrl": "",
     "parserUrl": ""

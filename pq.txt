@@ -1,9 +1,8 @@
-茅台资源站采集接口,https://www.yszzq.com/ziyuan/api/216.html
+影剧资源网采集接口,https://www.yszzq.com/ziyuan/api/240.html
 如意资源网采集接口,https://www.yszzq.com/ziyuan/api/205.html
 维密资源站采集接口,https://www.yszzq.com/ziyuan/api/257.html
 星夜资源站采集接口,https://www.yszzq.com/ziyuan/api/254.html
 巨量资源网采集接口,https://www.yszzq.com/ziyuan/api/250.html
-影剧资源网采集接口,https://www.yszzq.com/ziyuan/api/240.html
 黑料资源网采集接口大全,https://www.yszzq.com/ziyuan/api/233.html
 红牛资源采集地址,https://www.yszzq.com/ziyuan/api/119.html
 光速资源站采集接口地址,https://www.yszzq.com/ziyuan/api/135.html
@@ -13,13 +12,11 @@
 豪华资源网采集接口地址,https://www.yszzq.com/ziyuan/api/180.html
 虎牙资源采集网采集接口,https://www.yszzq.com/ziyuan/api/230.html
 爱奇艺资源站采集接口,https://www.yszzq.com/ziyuan/api/220.html
-豆瓣资源采集站采集接口大全,https://www.yszzq.com/ziyuan/api/207.html
 奶香香资源站采集接口,https://www.yszzq.com/ziyuan/api/185.html
 魔都动漫资源采集网采集接口,https://www.yszzq.com/ziyuan/api/181.html
 奥斯卡资源API采集接口大全,https://www.yszzq.com/ziyuan/api/155.html
 玉兔资源采集接口,https://www.yszzq.com/ziyuan/api/169.html
 ikun资源网采集接口,https://www.yszzq.com/ziyuan/api/188.html
-猫眼资源站采集接口,https://www.yszzq.com/ziyuan/api/224.html
 优质资源库采集接口,https://www.yszzq.com/ziyuan/api/149.html
 OK资源采集网采集接口,https://www.yszzq.com/ziyuan/api/235.html
 U酷资源网采集地址,https://www.yszzq.com/ziyuan/api/127.html
@@ -37,6 +34,7 @@ U酷资源网采集地址,https://www.yszzq.com/ziyuan/api/127.html
 非凡资源网采集接口,https://www.yszzq.com/ziyuan/api/186.html
 麒麟资源站全站采集接口,https://www.yszzq.com/ziyuan/api/192.html
 无尽资源网采集接口,https://www.yszzq.com/ziyuan/api/195.html
+失效豆瓣资源采集站采集接口大全,https://www.yszzq.com/ziyuan/api/207.html
 失效嘿嘿资源站采集接口,https://www.yszzq.com/ziyuan/api/258.html
 失效看看资源采集接口,https://www.yszzq.com/ziyuan/api/253.html
 失效乐播资源采集接口,https://www.yszzq.com/ziyuan/api/249.html
