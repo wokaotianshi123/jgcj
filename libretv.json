@@ -197,6 +197,10 @@
       "name": "金鹰资源",
       "api": "https://jyzyapi.com/provide/vod"
     },
+    "dd71": {
+      "name": "精品98",
+      "api": "https://jp98.vip/api.php/provide/vod"
+    },
     "f84f": {
       "name": "嘿嘿资源",
       "api": "https://api.heiapi.cc/api.php/provide/vod"

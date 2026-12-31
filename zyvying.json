@@ -294,6 +294,12 @@
     "useInSearchAll": true
   },
   {
+    "key": "精品98",
+    "name": "精品98",
+    "api": "https://jp98.vip/api.php/provide/vod/at/xml",
+    "useInSearchAll": true
+  },
+  {
     "key": "嘿嘿资源",
     "name": "嘿嘿资源",
     "api": "https://api.heiapi.cc/api.php/provide/vod/at/xml",

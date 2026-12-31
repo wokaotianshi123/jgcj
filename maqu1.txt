@@ -30,6 +30,7 @@ iKun资源,https://ikunzyapi.com/api.php/provide/vod/at/xml/
 魔都资源,https://www.mdzyapi.com/api.php/provide/vod/at/xml/
 金鹰资源,https://jyzyapi.com/provide/vod/at/xml/
 星夜资源站,https://xyezy.com/api.php/provide/vod/at/xml/
+精品98,https://jp98.vip/api.php/provide/vod/at/xml/
 嘿嘿资源,https://api.heiapi.cc/api.php/provide/vod/at/xml/
 火速资源,https://api.huosuapi.cc/api.php/provide/vod/at/xml/
 红楼资源,https://www.hlzyapi.vip/api.php/provide/vod/at/xml/

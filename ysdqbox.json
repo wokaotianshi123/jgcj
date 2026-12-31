@@ -442,6 +442,15 @@
   },
   {
     "type": "",
+    "sourceName": "精品98",
+    "baseUrl": "",
+    "apiUrl": "https://jp98.vip/api.php/provide/vod/at/xml",
+    "searchUrl": "",
+    "detailUrl": "",
+    "parserUrl": ""
+  },
+  {
+    "type": "",
     "sourceName": "嘿嘿资源",
     "baseUrl": "",
     "apiUrl": "https://api.heiapi.cc/api.php/provide/vod/at/xml",

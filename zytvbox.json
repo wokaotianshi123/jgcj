@@ -392,6 +392,14 @@
     "recordable": 0
   },
   {
+    "key": "精品98",
+    "name": "精品98",
+    "type": 1,
+    "api": "https://jp98.vip/api.php/provide/vod/",
+    "searchable": 1,
+    "recordable": 0
+  },
+  {
     "key": "嘿嘿资源",
     "name": "嘿嘿资源",
     "type": 1,

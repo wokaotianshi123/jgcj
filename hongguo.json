@@ -1,7 +1,7 @@
 {
   "format": "duanju-custom-sources",
   "version": 1,
-  "count": 74,
+  "count": 75,
   "sites": [
     {
       "name": "影剧资源网采集接口",
@@ -294,6 +294,12 @@
     {
       "name": "金鹰资源",
       "url": "https://jyzyapi.com/provide/vod/at/xml",
+      "rule": "",
+      "type": "json"
+    },
+    {
+      "name": "精品98",
+      "url": "https://jp98.vip/api.php/provide/vod/at/xml",
       "rule": "",
       "type": "json"
     },
