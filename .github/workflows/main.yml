@@ -111,6 +111,9 @@ jobs:
           retain_days: 2
           keep_minimum_runs: 6
 
+      - name: Clean temporary artifacts
+        run: rm -rf artifacts
+
       - name: Commit results
         run: |
           git config --local user.email "actions@github.com"
@@ -119,9 +122,11 @@ jobs:
                   hongguo.json libretv.json zcying.json \
                   zypcbox.json zytvbox.json zyvying.json \
                   ysdqbox.json
-          if [ -n "$(git status --porcelain)" ]; then
+          # 只根据已暂存（tracked 文件）的改动判断是否需要提交，
+          # 避免未跟踪目录（如 artifacts/）让判断恒为真、commit 因无内容可提交而失败
+          if git diff --cached --quiet; then
+            echo "No changes detected, skipping commit."
+          else
             git commit -m "Automatic update: 合并两站采集源并生成配置"
             git push
-          else
-            echo "No changes detected, skipping commit."
           fi
